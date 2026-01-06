@@ -1,0 +1,14 @@
+{
+  "name": "98e494a4f9c9af64",
+  "main": "98e494a4f9c9af64@359.js",
+  "version": "359.0.0",
+  "homepage": "https://observablehq.com/d/98e494a4f9c9af64",
+  "author": {
+    "name": "Berkeley MIDS W209 Information Visualization Course",
+    "url": "https://observablehq.com/@berkeleyvis"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
